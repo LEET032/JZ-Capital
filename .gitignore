@@ -1,0 +1,12 @@
+# Keep local Packet Tracer saves and unpacked data private.
+*.[pP][kK][tT]
+!/JZ-Capital.pkt
+*.pka
+*.pkt.*
+*.xml
+*.log
+*.bak
+*.zip
+*.tmp
+.DS_Store
+Thumbs.db
